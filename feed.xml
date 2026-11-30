@@ -5,6 +5,52 @@
     <link>https://www.rejmesbil.se</link>
     <description>Rejmes Bil Vehicle Inventory - Manufacturer Warranty</description>
     <item>
+    <g:id>fa3ab349-f475-5fcd-9b70-33df6f4805de</g:id>
+    <g:google_product_category>916</g:google_product_category>
+    <g:fb_product_category>173</g:fb_product_category>
+    <vehicle_id>fa3ab349-f475-5fcd-9b70-33df6f4805de</vehicle_id>
+    <vehicle_registration_plate>HHP95L</vehicle_registration_plate>
+    <g:title>Volvo XC60 T6 Plus Dark Edition | Dragkrok | 360-kamera</g:title>
+    <title>Volvo XC60 T6 Plus Dark Edition | Dragkrok | 360-kamera</title>
+    <g:description>T6 Plus Dark Edition | Dragkrok | 360-kamera. Utrustningsnivå: Plus Edition. Miltal: 2 343 mil. Årsmodell: 2025. Växellåda: Automat. Bränsle: Bensin+El. Registreringsnummer: HHP95L. Kontakta oss för mer information om detta fordon.</g:description>
+    <description>T6 Plus Dark Edition | Dragkrok | 360-kamera. Utrustningsnivå: Plus Edition. Miltal: 2 343 mil. Årsmodell: 2025. Växellåda: Automat. Bränsle: Bensin+El. Registreringsnummer: HHP95L. Kontakta oss för mer information om detta fordon.</description>
+    <g:link>https://www.rejmesbil.se/sok/id/fa3ab349-f475-5fcd-9b70-33df6f4805de</g:link>
+    <link>https://www.rejmesbil.se/sok/id/fa3ab349-f475-5fcd-9b70-33df6f4805de</link>
+    <url>https://www.rejmesbil.se/sok/id/fa3ab349-f475-5fcd-9b70-33df6f4805de</url>
+    <g:brand>Volvo</g:brand>
+    <brand>Volvo</brand>
+    <make>Volvo</make>
+    <g:image_link>https://cdn.wayke.se/cfit/v3/4f16c042-e25f-404d-9c39-8e9551921916?format=jpeg&amp;w=770&amp;h=514</g:image_link>
+    <image>
+      <url>https://cdn.wayke.se/cfit/v3/4f16c042-e25f-404d-9c39-8e9551921916?format=jpeg&amp;w=770&amp;h=514</url>
+      <tag>Exterior</tag>
+    </image>
+    <model>XC60</model>
+    <year>2025</year>
+    <mileage>
+      <value>23430</value>
+      <unit>KM</unit>
+    </mileage>
+    <body_style>SUV</body_style>
+    <fuel_type>Bensin+El</fuel_type>
+    <transmission>Automatic</transmission>
+    <g:price>539500 SEK</g:price>
+    <price>539500 SEK</price>
+    <address format="simple">
+      <component name="addr1">Rejmes Halland - Laholm</component>
+      <component name="city">Laholm</component>
+      <component name="region">Laholm</component>
+      <component name="country">SE</component>
+    </address>
+    <sale_price>539500 SEK</sale_price>
+    <g:availability>in stock</g:availability>
+    <availability>in stock</availability>
+    <g:condition>used</g:condition>
+    <condition>used</condition>
+    <state_of_vehicle>USED</state_of_vehicle>
+    <dealer_id>cddd81a6-5031-42cd-a468-67eb1f2299c7</dealer_id>
+    </item>
+    <item>
     <g:id>06175c88-caa6-50e8-a6b2-27e9c0835bc6</g:id>
     <g:google_product_category>916</g:google_product_category>
     <g:fb_product_category>173</g:fb_product_category>
@@ -1014,52 +1060,6 @@
     <g:condition>new</g:condition>
     <condition>new</condition>
     <state_of_vehicle>NEW</state_of_vehicle>
-    <dealer_id>81e8dd8a-5822-455c-aa41-e4a9420a2a5b</dealer_id>
-    </item>
-    <item>
-    <g:id>7f39035f-0fad-5ed3-a273-e468b3e4b0cb</g:id>
-    <g:google_product_category>916</g:google_product_category>
-    <g:fb_product_category>173</g:fb_product_category>
-    <vehicle_id>7f39035f-0fad-5ed3-a273-e468b3e4b0cb</vehicle_id>
-    <vehicle_registration_plate>SRB04N</vehicle_registration_plate>
-    <g:title>Volvo EX40 M ExtR PlusBlackE | Drag | 360° |</g:title>
-    <title>Volvo EX40 M ExtR PlusBlackE | Drag | 360° |</title>
-    <g:description>M ExtR PlusBlackE | Drag | 360° |. Utrustningsnivå: Plus. Miltal: 2 590 mil. Årsmodell: 2025. Växellåda: Automat. Bränsle: El. Registreringsnummer: SRB04N. Kontakta oss för mer information om detta fordon.</g:description>
-    <description>M ExtR PlusBlackE | Drag | 360° |. Utrustningsnivå: Plus. Miltal: 2 590 mil. Årsmodell: 2025. Växellåda: Automat. Bränsle: El. Registreringsnummer: SRB04N. Kontakta oss för mer information om detta fordon.</description>
-    <g:link>https://www.rejmesbil.se/sok/id/7f39035f-0fad-5ed3-a273-e468b3e4b0cb</g:link>
-    <link>https://www.rejmesbil.se/sok/id/7f39035f-0fad-5ed3-a273-e468b3e4b0cb</link>
-    <url>https://www.rejmesbil.se/sok/id/7f39035f-0fad-5ed3-a273-e468b3e4b0cb</url>
-    <g:brand>Volvo</g:brand>
-    <brand>Volvo</brand>
-    <make>Volvo</make>
-    <g:image_link>https://cdn.wayke.se/cfit/v3/a67cdd86bd0f49c5931a6f0d3ebcc65c/4b9a8ab43bb248f89675d1ae2f0c6b1f?format=jpeg&amp;w=770&amp;h=514</g:image_link>
-    <image>
-      <url>https://cdn.wayke.se/cfit/v3/a67cdd86bd0f49c5931a6f0d3ebcc65c/4b9a8ab43bb248f89675d1ae2f0c6b1f?format=jpeg&amp;w=770&amp;h=514</url>
-      <tag>Exterior</tag>
-    </image>
-    <model>EX40</model>
-    <year>2025</year>
-    <mileage>
-      <value>25900</value>
-      <unit>KM</unit>
-    </mileage>
-    <body_style>Sedan</body_style>
-    <fuel_type>Electric</fuel_type>
-    <transmission>Automatic</transmission>
-    <g:price>479500 SEK</g:price>
-    <price>479500 SEK</price>
-    <address format="simple">
-      <component name="addr1">Rejmes Halland - Halmstad</component>
-      <component name="city">Halmstad</component>
-      <component name="region">Halmstad</component>
-      <component name="country">SE</component>
-    </address>
-    <sale_price>479500 SEK</sale_price>
-    <g:availability>in stock</g:availability>
-    <availability>in stock</availability>
-    <g:condition>used</g:condition>
-    <condition>used</condition>
-    <state_of_vehicle>USED</state_of_vehicle>
     <dealer_id>81e8dd8a-5822-455c-aa41-e4a9420a2a5b</dealer_id>
     </item>
     <item>
@@ -5425,52 +5425,6 @@
       <component name="country">SE</component>
     </address>
     <sale_price>369500 SEK</sale_price>
-    <g:availability>in stock</g:availability>
-    <availability>in stock</availability>
-    <g:condition>used</g:condition>
-    <condition>used</condition>
-    <state_of_vehicle>USED</state_of_vehicle>
-    <dealer_id>81e8dd8a-5822-455c-aa41-e4a9420a2a5b</dealer_id>
-    </item>
-    <item>
-    <g:id>1e2232ed-271c-4502-933d-9da538a7c7a5</g:id>
-    <g:google_product_category>916</g:google_product_category>
-    <g:fb_product_category>173</g:fb_product_category>
-    <vehicle_id>1e2232ed-271c-4502-933d-9da538a7c7a5</vehicle_id>
-    <vehicle_registration_plate>HHP95L</vehicle_registration_plate>
-    <g:title>Volvo XC60 T6 Plus Dark Edition | Dragkrok | 360-kamera</g:title>
-    <title>Volvo XC60 T6 Plus Dark Edition | Dragkrok | 360-kamera</title>
-    <g:description>T6 Plus Dark Edition | Dragkrok | 360-kamera. Utrustningsnivå: Plus Edition. Miltal: 2 343 mil. Årsmodell: 2025. Växellåda: Automat. Bränsle: Bensin+El. Registreringsnummer: HHP95L. Kontakta oss för mer information om detta fordon.</g:description>
-    <description>T6 Plus Dark Edition | Dragkrok | 360-kamera. Utrustningsnivå: Plus Edition. Miltal: 2 343 mil. Årsmodell: 2025. Växellåda: Automat. Bränsle: Bensin+El. Registreringsnummer: HHP95L. Kontakta oss för mer information om detta fordon.</description>
-    <g:link>https://www.rejmesbil.se/sok/id/1e2232ed-271c-4502-933d-9da538a7c7a5</g:link>
-    <link>https://www.rejmesbil.se/sok/id/1e2232ed-271c-4502-933d-9da538a7c7a5</link>
-    <url>https://www.rejmesbil.se/sok/id/1e2232ed-271c-4502-933d-9da538a7c7a5</url>
-    <g:brand>Volvo</g:brand>
-    <brand>Volvo</brand>
-    <make>Volvo</make>
-    <g:image_link>https://cdn.wayke.se/cfit/v3/71aa9f3c7bac4bc28206322e2072d710/a12d55b83a88413f922461fcbe7ae5fe?format=jpeg&amp;w=770&amp;overlay=7ec3284a-9406-4862-adb3-9c7cd363ef5a</g:image_link>
-    <image>
-      <url>https://cdn.wayke.se/cfit/v3/71aa9f3c7bac4bc28206322e2072d710/a12d55b83a88413f922461fcbe7ae5fe?format=jpeg&amp;w=770&amp;overlay=7ec3284a-9406-4862-adb3-9c7cd363ef5a</url>
-      <tag>Exterior</tag>
-    </image>
-    <model>XC60</model>
-    <year>2025</year>
-    <mileage>
-      <value>23430</value>
-      <unit>KM</unit>
-    </mileage>
-    <body_style>SUV</body_style>
-    <fuel_type>Bensin+El</fuel_type>
-    <transmission>Automatic</transmission>
-    <g:price>539500 SEK</g:price>
-    <price>539500 SEK</price>
-    <address format="simple">
-      <component name="addr1">Rejmes Halland - Halmstad</component>
-      <component name="city">Halmstad</component>
-      <component name="region">Halmstad</component>
-      <component name="country">SE</component>
-    </address>
-    <sale_price>539500 SEK</sale_price>
     <g:availability>in stock</g:availability>
     <availability>in stock</availability>
     <g:condition>used</g:condition>
