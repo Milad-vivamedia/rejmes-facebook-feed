@@ -5,15 +5,107 @@
     <link>https://www.rejmesbil.se</link>
     <description>Rejmes Bil Vehicle Inventory - Manufacturer Warranty</description>
     <item>
+    <g:id>085ddd9d-461e-527e-9c70-e86199012a70</g:id>
+    <g:google_product_category>916</g:google_product_category>
+    <g:fb_product_category>173</g:fb_product_category>
+    <vehicle_id>085ddd9d-461e-527e-9c70-e86199012a70</vehicle_id>
+    <vehicle_registration_plate>BDN82X</vehicle_registration_plate>
+    <g:title>Volvo EX40 M ExtR Plus SE | Dragkrok | Backkamera |</g:title>
+    <title>Volvo EX40 M ExtR Plus SE | Dragkrok | Backkamera |</title>
+    <g:description>M ExtR Plus SE | Dragkrok | Backkamera |. Utrustningsnivå: Plus Special Edition. Miltal: 1 349 mil. Årsmodell: 2026. Växellåda: Automat. Bränsle: El. Registreringsnummer: BDN82X. Kontakta oss för mer information om detta fordon.</g:description>
+    <description>M ExtR Plus SE | Dragkrok | Backkamera |. Utrustningsnivå: Plus Special Edition. Miltal: 1 349 mil. Årsmodell: 2026. Växellåda: Automat. Bränsle: El. Registreringsnummer: BDN82X. Kontakta oss för mer information om detta fordon.</description>
+    <g:link>https://www.rejmesbil.se/sok/id/085ddd9d-461e-527e-9c70-e86199012a70</g:link>
+    <link>https://www.rejmesbil.se/sok/id/085ddd9d-461e-527e-9c70-e86199012a70</link>
+    <url>https://www.rejmesbil.se/sok/id/085ddd9d-461e-527e-9c70-e86199012a70</url>
+    <g:brand>Volvo</g:brand>
+    <brand>Volvo</brand>
+    <make>Volvo</make>
+    <g:image_link>https://cdn.wayke.se/cfit/v3/8d6318ce-0c0f-4848-96eb-3f6b5890848d?format=jpeg&amp;w=770&amp;h=514</g:image_link>
+    <image>
+      <url>https://cdn.wayke.se/cfit/v3/8d6318ce-0c0f-4848-96eb-3f6b5890848d?format=jpeg&amp;w=770&amp;h=514</url>
+      <tag>Exterior</tag>
+    </image>
+    <model>EX40</model>
+    <year>2026</year>
+    <mileage>
+      <value>13490</value>
+      <unit>KM</unit>
+    </mileage>
+    <body_style>Sedan</body_style>
+    <fuel_type>Electric</fuel_type>
+    <transmission>Automatic</transmission>
+    <g:price>499500 SEK</g:price>
+    <price>499500 SEK</price>
+    <address format="simple">
+      <component name="addr1">Rejmes Halland - Laholm</component>
+      <component name="city">Laholm</component>
+      <component name="region">Laholm</component>
+      <component name="country">SE</component>
+    </address>
+    <sale_price>499500 SEK</sale_price>
+    <g:availability>in stock</g:availability>
+    <availability>in stock</availability>
+    <g:condition>new</g:condition>
+    <condition>new</condition>
+    <state_of_vehicle>NEW</state_of_vehicle>
+    <dealer_id>cddd81a6-5031-42cd-a468-67eb1f2299c7</dealer_id>
+    </item>
+    <item>
+    <g:id>9025735a-75a7-46a1-ad99-8d688c9e6c0d</g:id>
+    <g:google_product_category>916</g:google_product_category>
+    <g:fb_product_category>173</g:fb_product_category>
+    <vehicle_id>9025735a-75a7-46a1-ad99-8d688c9e6c0d</vehicle_id>
+    <vehicle_registration_plate>RTF29F</vehicle_registration_plate>
+    <g:title>Volvo C40 Plus Edition | Dragkrok | Parkeringskamera bak</g:title>
+    <title>Volvo C40 Plus Edition | Dragkrok | Parkeringskamera bak</title>
+    <g:description>Plus Edition | Dragkrok | Parkeringskamera bak. Utrustningsnivå: Plus. Miltal: 2 582 mil. Årsmodell: 2023. Växellåda: Automat. Bränsle: El. Registreringsnummer: RTF29F. Kontakta oss för mer information om detta fordon.</g:description>
+    <description>Plus Edition | Dragkrok | Parkeringskamera bak. Utrustningsnivå: Plus. Miltal: 2 582 mil. Årsmodell: 2023. Växellåda: Automat. Bränsle: El. Registreringsnummer: RTF29F. Kontakta oss för mer information om detta fordon.</description>
+    <g:link>https://www.rejmesbil.se/sok/id/9025735a-75a7-46a1-ad99-8d688c9e6c0d</g:link>
+    <link>https://www.rejmesbil.se/sok/id/9025735a-75a7-46a1-ad99-8d688c9e6c0d</link>
+    <url>https://www.rejmesbil.se/sok/id/9025735a-75a7-46a1-ad99-8d688c9e6c0d</url>
+    <g:brand>Volvo</g:brand>
+    <brand>Volvo</brand>
+    <make>Volvo</make>
+    <g:image_link>https://cdn.wayke.se/cfit/v3/f575b0c7-b4bf-4b0c-b88f-45fc5d94b3d6?format=jpeg&amp;w=770&amp;h=514</g:image_link>
+    <image>
+      <url>https://cdn.wayke.se/cfit/v3/f575b0c7-b4bf-4b0c-b88f-45fc5d94b3d6?format=jpeg&amp;w=770&amp;h=514</url>
+      <tag>Exterior</tag>
+    </image>
+    <model>C40</model>
+    <year>2023</year>
+    <mileage>
+      <value>25820</value>
+      <unit>KM</unit>
+    </mileage>
+    <body_style>Sedan</body_style>
+    <fuel_type>Electric</fuel_type>
+    <transmission>Automatic</transmission>
+    <g:price>359500 SEK</g:price>
+    <price>359500 SEK</price>
+    <address format="simple">
+      <component name="addr1">Rejmes Halland - Laholm</component>
+      <component name="city">Laholm</component>
+      <component name="region">Laholm</component>
+      <component name="country">SE</component>
+    </address>
+    <sale_price>359500 SEK</sale_price>
+    <g:availability>in stock</g:availability>
+    <availability>in stock</availability>
+    <g:condition>used</g:condition>
+    <condition>used</condition>
+    <state_of_vehicle>USED</state_of_vehicle>
+    <dealer_id>cddd81a6-5031-42cd-a468-67eb1f2299c7</dealer_id>
+    </item>
+    <item>
     <g:id>fa3ab349-f475-5fcd-9b70-33df6f4805de</g:id>
     <g:google_product_category>916</g:google_product_category>
     <g:fb_product_category>173</g:fb_product_category>
     <vehicle_id>fa3ab349-f475-5fcd-9b70-33df6f4805de</vehicle_id>
     <vehicle_registration_plate>HHP95L</vehicle_registration_plate>
-    <g:title>Volvo XC60 T6 Plus Dark Edition | Dragkrok | 360-kamera</g:title>
-    <title>Volvo XC60 T6 Plus Dark Edition | Dragkrok | 360-kamera</title>
-    <g:description>T6 Plus Dark Edition | Dragkrok | 360-kamera. Utrustningsnivå: Plus Edition. Miltal: 2 343 mil. Årsmodell: 2025. Växellåda: Automat. Bränsle: Bensin+El. Registreringsnummer: HHP95L. Kontakta oss för mer information om detta fordon.</g:description>
-    <description>T6 Plus Dark Edition | Dragkrok | 360-kamera. Utrustningsnivå: Plus Edition. Miltal: 2 343 mil. Årsmodell: 2025. Växellåda: Automat. Bränsle: Bensin+El. Registreringsnummer: HHP95L. Kontakta oss för mer information om detta fordon.</description>
+    <g:title>Volvo XC60 T6 Plus Dark Edition | Drag | 360° | Läder | Panorama |</g:title>
+    <title>Volvo XC60 T6 Plus Dark Edition | Drag | 360° | Läder | Panorama |</title>
+    <g:description>T6 Plus Dark Edition | Drag | 360° | Läder | Panorama |. Utrustningsnivå: Plus Edition. Miltal: 2 343 mil. Årsmodell: 2025. Växellåda: Automat. Bränsle: Bensin+El. Registreringsnummer: HHP95L. Kontakta oss för mer information om detta fordon.</g:description>
+    <description>T6 Plus Dark Edition | Drag | 360° | Läder | Panorama |. Utrustningsnivå: Plus Edition. Miltal: 2 343 mil. Årsmodell: 2025. Växellåda: Automat. Bränsle: Bensin+El. Registreringsnummer: HHP95L. Kontakta oss för mer information om detta fordon.</description>
     <g:link>https://www.rejmesbil.se/sok/id/fa3ab349-f475-5fcd-9b70-33df6f4805de</g:link>
     <link>https://www.rejmesbil.se/sok/id/fa3ab349-f475-5fcd-9b70-33df6f4805de</link>
     <url>https://www.rejmesbil.se/sok/id/fa3ab349-f475-5fcd-9b70-33df6f4805de</url>
@@ -1666,10 +1758,10 @@
     <g:fb_product_category>173</g:fb_product_category>
     <vehicle_id>f66038aa-f923-5bd6-aee0-7a59d5afbdbb</vehicle_id>
     <vehicle_registration_plate>RJB88G</vehicle_registration_plate>
-    <g:title>Volvo XC60 T6 Plus Dark Nordic Edt | Dragkrok | H/K | 360-kamera</g:title>
-    <title>Volvo XC60 T6 Plus Dark Nordic Edt | Dragkrok | H/K | 360-kamera</title>
-    <g:description>T6 Plus Dark Nordic Edt | Dragkrok | H/K | 360-kamera. Utrustningsnivå: Plus Nordic Edition. Miltal: 1 881 mil. Årsmodell: 2026. Växellåda: Automat. Bränsle: Bensin+El. Registreringsnummer: RJB88G. Kontakta oss för mer information om detta fordon.</g:description>
-    <description>T6 Plus Dark Nordic Edt | Dragkrok | H/K | 360-kamera. Utrustningsnivå: Plus Nordic Edition. Miltal: 1 881 mil. Årsmodell: 2026. Växellåda: Automat. Bränsle: Bensin+El. Registreringsnummer: RJB88G. Kontakta oss för mer information om detta fordon.</description>
+    <g:title>Volvo XC60 T6 Plus Dark Nordic Edt | Drag | H/K | 360° | Teknikpaket |</g:title>
+    <title>Volvo XC60 T6 Plus Dark Nordic Edt | Drag | H/K | 360° | Teknikpaket |</title>
+    <g:description>T6 Plus Dark Nordic Edt | Drag | H/K | 360° | Teknikpaket |. Utrustningsnivå: Plus Nordic Edition. Miltal: 1 881 mil. Årsmodell: 2026. Växellåda: Automat. Bränsle: Bensin+El. Registreringsnummer: RJB88G. Kontakta oss för mer information om detta fordon.</g:description>
+    <description>T6 Plus Dark Nordic Edt | Drag | H/K | 360° | Teknikpaket |. Utrustningsnivå: Plus Nordic Edition. Miltal: 1 881 mil. Årsmodell: 2026. Växellåda: Automat. Bränsle: Bensin+El. Registreringsnummer: RJB88G. Kontakta oss för mer information om detta fordon.</description>
     <g:link>https://www.rejmesbil.se/sok/id/f66038aa-f923-5bd6-aee0-7a59d5afbdbb</g:link>
     <link>https://www.rejmesbil.se/sok/id/f66038aa-f923-5bd6-aee0-7a59d5afbdbb</link>
     <url>https://www.rejmesbil.se/sok/id/f66038aa-f923-5bd6-aee0-7a59d5afbdbb</url>
@@ -3309,52 +3401,6 @@
       <component name="country">SE</component>
     </address>
     <sale_price>514500 SEK</sale_price>
-    <g:availability>in stock</g:availability>
-    <availability>in stock</availability>
-    <g:condition>new</g:condition>
-    <condition>new</condition>
-    <state_of_vehicle>NEW</state_of_vehicle>
-    <dealer_id>81e8dd8a-5822-455c-aa41-e4a9420a2a5b</dealer_id>
-    </item>
-    <item>
-    <g:id>e4fae9e6-949b-4aff-937c-cc211c2e3f52</g:id>
-    <g:google_product_category>916</g:google_product_category>
-    <g:fb_product_category>173</g:fb_product_category>
-    <vehicle_id>e4fae9e6-949b-4aff-937c-cc211c2e3f52</vehicle_id>
-    <vehicle_registration_plate>BDN82X</vehicle_registration_plate>
-    <g:title>Volvo EX40 M ExtR Plus SE | Dragkrok | Backkamera |</g:title>
-    <title>Volvo EX40 M ExtR Plus SE | Dragkrok | Backkamera |</title>
-    <g:description>M ExtR Plus SE | Dragkrok | Backkamera |. Utrustningsnivå: Plus Special Edition. Miltal: 1 349 mil. Årsmodell: 2026. Växellåda: Automat. Bränsle: El. Registreringsnummer: BDN82X. Kontakta oss för mer information om detta fordon.</g:description>
-    <description>M ExtR Plus SE | Dragkrok | Backkamera |. Utrustningsnivå: Plus Special Edition. Miltal: 1 349 mil. Årsmodell: 2026. Växellåda: Automat. Bränsle: El. Registreringsnummer: BDN82X. Kontakta oss för mer information om detta fordon.</description>
-    <g:link>https://www.rejmesbil.se/sok/id/e4fae9e6-949b-4aff-937c-cc211c2e3f52</g:link>
-    <link>https://www.rejmesbil.se/sok/id/e4fae9e6-949b-4aff-937c-cc211c2e3f52</link>
-    <url>https://www.rejmesbil.se/sok/id/e4fae9e6-949b-4aff-937c-cc211c2e3f52</url>
-    <g:brand>Volvo</g:brand>
-    <brand>Volvo</brand>
-    <make>Volvo</make>
-    <g:image_link>https://cdn.wayke.se/cfit/v3/2845ab5bd4874ee1a65796d7f2805b47/2a92b1df7515466a99f2408553e7e1dd?format=jpeg&amp;w=770&amp;h=514</g:image_link>
-    <image>
-      <url>https://cdn.wayke.se/cfit/v3/2845ab5bd4874ee1a65796d7f2805b47/2a92b1df7515466a99f2408553e7e1dd?format=jpeg&amp;w=770&amp;h=514</url>
-      <tag>Exterior</tag>
-    </image>
-    <model>EX40</model>
-    <year>2026</year>
-    <mileage>
-      <value>13490</value>
-      <unit>KM</unit>
-    </mileage>
-    <body_style>Sedan</body_style>
-    <fuel_type>Electric</fuel_type>
-    <transmission>Automatic</transmission>
-    <g:price>499500 SEK</g:price>
-    <price>499500 SEK</price>
-    <address format="simple">
-      <component name="addr1">Rejmes Halland - Halmstad</component>
-      <component name="city">Halmstad</component>
-      <component name="region">Halmstad</component>
-      <component name="country">SE</component>
-    </address>
-    <sale_price>499500 SEK</sale_price>
     <g:availability>in stock</g:availability>
     <availability>in stock</availability>
     <g:condition>new</g:condition>
