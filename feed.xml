@@ -5,6 +5,93 @@
     <link>https://www.rejmesbil.se</link>
     <description>Rejmes Bil Vehicle Inventory - Manufacturer Warranty</description>
     <item>
+    <g:id>389381f9-d0fb-562b-92ec-61a8ee7faebc</g:id>
+    <g:google_product_category>916</g:google_product_category>
+    <g:fb_product_category>173</g:fb_product_category>
+    <vehicle_id>389381f9-d0fb-562b-92ec-61a8ee7faebc</vehicle_id>
+    <vehicle_registration_plate>JBB74J</vehicle_registration_plate>
+    <g:title>Volvo EX40 M Ext Ultra | Panorma | 360° | H/K |</g:title>
+    <title>Volvo EX40 M Ext Ultra | Panorma | 360° | H/K |</title>
+    <g:description>M Ext Ultra | Panorma | 360° | H/K |. Utrustningsnivå: Ultra. Miltal: 3 699 mil. Årsmodell: 2025. Växellåda: Automat. Bränsle: El. Registreringsnummer: JBB74J. Kontakta oss för mer information om detta fordon.</g:description>
+    <description>M Ext Ultra | Panorma | 360° | H/K |. Utrustningsnivå: Ultra. Miltal: 3 699 mil. Årsmodell: 2025. Växellåda: Automat. Bränsle: El. Registreringsnummer: JBB74J. Kontakta oss för mer information om detta fordon.</description>
+    <g:link>https://www.rejmesbil.se/sok/id/389381f9-d0fb-562b-92ec-61a8ee7faebc</g:link>
+    <link>https://www.rejmesbil.se/sok/id/389381f9-d0fb-562b-92ec-61a8ee7faebc</link>
+    <url>https://www.rejmesbil.se/sok/id/389381f9-d0fb-562b-92ec-61a8ee7faebc</url>
+    <g:brand>Volvo</g:brand>
+    <brand>Volvo</brand>
+    <make>Volvo</make>
+    <model>EX40</model>
+    <year>2025</year>
+    <mileage>
+      <value>36990</value>
+      <unit>KM</unit>
+    </mileage>
+    <body_style>Sedan</body_style>
+    <fuel_type>Electric</fuel_type>
+    <transmission>Automatic</transmission>
+    <g:price>479500 SEK</g:price>
+    <price>479500 SEK</price>
+    <address format="simple">
+      <component name="addr1">Rejmes Halland - Halmstad</component>
+      <component name="city">Halmstad</component>
+      <component name="region">Halmstad</component>
+      <component name="country">SE</component>
+    </address>
+    <sale_price>479500 SEK</sale_price>
+    <g:availability>in stock</g:availability>
+    <availability>in stock</availability>
+    <g:condition>used</g:condition>
+    <condition>used</condition>
+    <state_of_vehicle>USED</state_of_vehicle>
+    <dealer_id>81e8dd8a-5822-455c-aa41-e4a9420a2a5b</dealer_id>
+    </item>
+    <item>
+    <g:id>1254f199-1fbe-5adf-b444-131e01ba3543</g:id>
+    <g:google_product_category>916</g:google_product_category>
+    <g:fb_product_category>173</g:fb_product_category>
+    <vehicle_id>1254f199-1fbe-5adf-b444-131e01ba3543</vehicle_id>
+    <vehicle_registration_plate>PHF73A</vehicle_registration_plate>
+    <g:title>Volvo ES90 M Ext Ultra | Drag | B&amp;W | 360° | Massage |</g:title>
+    <title>Volvo ES90 M Ext Ultra | Drag | B&amp;W | 360° | Massage |</title>
+    <g:description>M Ext Ultra | Drag | B&amp;W | 360° | Massage |. Utrustningsnivå: Ultra. Miltal: 2 205 mil. Årsmodell: 2026. Växellåda: Automat. Bränsle: El. Registreringsnummer: PHF73A. Kontakta oss för mer information om detta fordon.</g:description>
+    <description>M Ext Ultra | Drag | B&amp;W | 360° | Massage |. Utrustningsnivå: Ultra. Miltal: 2 205 mil. Årsmodell: 2026. Växellåda: Automat. Bränsle: El. Registreringsnummer: PHF73A. Kontakta oss för mer information om detta fordon.</description>
+    <g:link>https://www.rejmesbil.se/sok/id/1254f199-1fbe-5adf-b444-131e01ba3543</g:link>
+    <link>https://www.rejmesbil.se/sok/id/1254f199-1fbe-5adf-b444-131e01ba3543</link>
+    <url>https://www.rejmesbil.se/sok/id/1254f199-1fbe-5adf-b444-131e01ba3543</url>
+    <g:brand>Volvo</g:brand>
+    <brand>Volvo</brand>
+    <make>Volvo</make>
+    <g:image_link>https://cdn.wayke.se/cfit/v3/1df9a3c71f634721a055a49d5bffaab7/2c3b7a95df764a659b4fea151ea4b6f9?format=jpeg&amp;w=770&amp;h=514</g:image_link>
+    <image>
+      <url>https://cdn.wayke.se/cfit/v3/1df9a3c71f634721a055a49d5bffaab7/2c3b7a95df764a659b4fea151ea4b6f9?format=jpeg&amp;w=770&amp;h=514</url>
+      <tag>Exterior</tag>
+    </image>
+    <model>ES90</model>
+    <year>2026</year>
+    <mileage>
+      <value>22050</value>
+      <unit>KM</unit>
+    </mileage>
+    <body_style>Sedan</body_style>
+    <fuel_type>Electric</fuel_type>
+    <transmission>Automatic</transmission>
+    <g:price>699500 SEK</g:price>
+    <price>699500 SEK</price>
+    <address format="simple">
+      <component name="addr1">Rejmes Halland - Halmstad</component>
+      <component name="city">Halmstad</component>
+      <component name="region">Halmstad</component>
+      <component name="country">SE</component>
+    </address>
+    <sale_price>699500 SEK</sale_price>
+    <g:availability>in stock</g:availability>
+    <availability>in stock</availability>
+    <g:condition>new</g:condition>
+    <condition>new</condition>
+    <state_of_vehicle>NEW</state_of_vehicle>
+    <dealer_id>81e8dd8a-5822-455c-aa41-e4a9420a2a5b</dealer_id>
+    </item>
+    <item>
     <g:id>fae35748-1779-57bc-bc52-f576852bedbb</g:id>
     <g:google_product_category>916</g:google_product_category>
     <g:fb_product_category>173</g:fb_product_category>
@@ -20,6 +107,11 @@
     <g:brand>Volvo</g:brand>
     <brand>Volvo</brand>
     <make>Volvo</make>
+    <g:image_link>https://cdn.wayke.se/cfit/v3/2a17e51f68c44771985d38015846a316/635ec8111b654a8aa263c7346617a2fc?format=jpeg&amp;w=770&amp;h=514</g:image_link>
+    <image>
+      <url>https://cdn.wayke.se/cfit/v3/2a17e51f68c44771985d38015846a316/635ec8111b654a8aa263c7346617a2fc?format=jpeg&amp;w=770&amp;h=514</url>
+      <tag>Exterior</tag>
+    </image>
     <model>EX40</model>
     <year>2026</year>
     <mileage>
@@ -61,9 +153,9 @@
     <g:brand>Volvo</g:brand>
     <brand>Volvo</brand>
     <make>Volvo</make>
-    <g:image_link>https://cdn.wayke.se/cfit/v3/9751a18a88a549c8a12a5113467e8b54/a82d5d818e7c43a8ae40573408079dff?format=jpeg&amp;w=770&amp;h=514</g:image_link>
+    <g:image_link>https://cdn.wayke.se/cfit/v3/86f6e8178f5b4ca88858a6daecbbea53/88f826d603a94b458a11c6d1f6fe641b?format=jpeg&amp;w=770&amp;h=514</g:image_link>
     <image>
-      <url>https://cdn.wayke.se/cfit/v3/9751a18a88a549c8a12a5113467e8b54/a82d5d818e7c43a8ae40573408079dff?format=jpeg&amp;w=770&amp;h=514</url>
+      <url>https://cdn.wayke.se/cfit/v3/86f6e8178f5b4ca88858a6daecbbea53/88f826d603a94b458a11c6d1f6fe641b?format=jpeg&amp;w=770&amp;h=514</url>
       <tag>Exterior</tag>
     </image>
     <model>EX30</model>
@@ -4973,10 +5065,10 @@
     <g:fb_product_category>173</g:fb_product_category>
     <vehicle_id>e2a29cc9-0013-485f-a4a3-3e817c0365da</vehicle_id>
     <vehicle_registration_plate>KRG79K</vehicle_registration_plate>
-    <g:title>Volvo XC40 T5 TE R-Design | 360 Kamera | Dragkrok |</g:title>
-    <title>Volvo XC40 T5 TE R-Design | 360 Kamera | Dragkrok |</title>
-    <g:description>T5 TE R-Design | 360 Kamera | Dragkrok |. Utrustningsnivå: R-Design. Miltal: 4 398 mil. Årsmodell: 2020. Växellåda: Automat. Bränsle: Bensin+El. Registreringsnummer: KRG79K. Kontakta oss för mer information om detta fordon.</g:description>
-    <description>T5 TE R-Design | 360 Kamera | Dragkrok |. Utrustningsnivå: R-Design. Miltal: 4 398 mil. Årsmodell: 2020. Växellåda: Automat. Bränsle: Bensin+El. Registreringsnummer: KRG79K. Kontakta oss för mer information om detta fordon.</description>
+    <g:title>Volvo XC40 T5 TE R-Design | 360° | Dragkrok | Läder | Teknikpaket |</g:title>
+    <title>Volvo XC40 T5 TE R-Design | 360° | Dragkrok | Läder | Teknikpaket |</title>
+    <g:description>T5 TE R-Design | 360° | Dragkrok | Läder | Teknikpaket |. Utrustningsnivå: R-Design. Miltal: 4 398 mil. Årsmodell: 2020. Växellåda: Automat. Bränsle: Bensin+El. Registreringsnummer: KRG79K. Kontakta oss för mer information om detta fordon.</g:description>
+    <description>T5 TE R-Design | 360° | Dragkrok | Läder | Teknikpaket |. Utrustningsnivå: R-Design. Miltal: 4 398 mil. Årsmodell: 2020. Växellåda: Automat. Bränsle: Bensin+El. Registreringsnummer: KRG79K. Kontakta oss för mer information om detta fordon.</description>
     <g:link>https://www.rejmesbil.se/sok/id/e2a29cc9-0013-485f-a4a3-3e817c0365da</g:link>
     <link>https://www.rejmesbil.se/sok/id/e2a29cc9-0013-485f-a4a3-3e817c0365da</link>
     <url>https://www.rejmesbil.se/sok/id/e2a29cc9-0013-485f-a4a3-3e817c0365da</url>
