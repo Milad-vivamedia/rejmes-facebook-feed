@@ -5,6 +5,277 @@
     <link>https://www.rejmesbil.se</link>
     <description>Rejmes Bil Vehicle Inventory - Manufacturer Warranty</description>
     <item>
+    <g:id>b9055e84-0f3c-5ddb-b218-cde4eb826045</g:id>
+    <g:google_product_category>916</g:google_product_category>
+    <g:fb_product_category>173</g:fb_product_category>
+    <vehicle_id>b9055e84-0f3c-5ddb-b218-cde4eb826045</vehicle_id>
+    <vehicle_registration_plate>WWN37R</vehicle_registration_plate>
+    <g:title>Volvo XC60 T6 Plus Dark Edition | Drag | H/K |  Panorama | Backkamera | Läder |</g:title>
+    <title>Volvo XC60 T6 Plus Dark Edition | Drag | H/K |  Panorama | Backkamera | Läder |</title>
+    <g:description>T6 Plus Dark Edition | Drag | H/K |  Panorama | Backkamera | Läder |. Utrustningsnivå: Plus Edition. Miltal: 10 885 mil. Årsmodell: 2025. Växellåda: Automat. Bränsle: Bensin+El. Registreringsnummer: WWN37R. Kontakta oss för mer information om detta fordon.</g:description>
+    <description>T6 Plus Dark Edition | Drag | H/K |  Panorama | Backkamera | Läder |. Utrustningsnivå: Plus Edition. Miltal: 10 885 mil. Årsmodell: 2025. Växellåda: Automat. Bränsle: Bensin+El. Registreringsnummer: WWN37R. Kontakta oss för mer information om detta fordon.</description>
+    <g:link>https://www.rejmesbil.se/sok/id/b9055e84-0f3c-5ddb-b218-cde4eb826045</g:link>
+    <link>https://www.rejmesbil.se/sok/id/b9055e84-0f3c-5ddb-b218-cde4eb826045</link>
+    <url>https://www.rejmesbil.se/sok/id/b9055e84-0f3c-5ddb-b218-cde4eb826045</url>
+    <g:brand>Volvo</g:brand>
+    <brand>Volvo</brand>
+    <make>Volvo</make>
+    <model>XC60</model>
+    <year>2025</year>
+    <mileage>
+      <value>108850</value>
+      <unit>KM</unit>
+    </mileage>
+    <body_style>SUV</body_style>
+    <fuel_type>Bensin+El</fuel_type>
+    <transmission>Automatic</transmission>
+    <g:price>479500 SEK</g:price>
+    <price>479500 SEK</price>
+    <address format="simple">
+      <component name="addr1">Rejmes Halland - Halmstad</component>
+      <component name="city">Halmstad</component>
+      <component name="region">Halmstad</component>
+      <component name="country">SE</component>
+    </address>
+    <sale_price>479500 SEK</sale_price>
+    <g:availability>in stock</g:availability>
+    <availability>in stock</availability>
+    <g:condition>used</g:condition>
+    <condition>used</condition>
+    <state_of_vehicle>USED</state_of_vehicle>
+    <dealer_id>81e8dd8a-5822-455c-aa41-e4a9420a2a5b</dealer_id>
+    </item>
+    <item>
+    <g:id>50e932be-2dfd-5b57-9c3f-9c9def2f9af3</g:id>
+    <g:google_product_category>916</g:google_product_category>
+    <g:fb_product_category>173</g:fb_product_category>
+    <vehicle_id>50e932be-2dfd-5b57-9c3f-9c9def2f9af3</vehicle_id>
+    <vehicle_registration_plate>RCP91L</vehicle_registration_plate>
+    <g:title>Volvo EX30 M Ext Plus | Backkamera | H/K |</g:title>
+    <title>Volvo EX30 M Ext Plus | Backkamera | H/K |</title>
+    <g:description>M Ext Plus | Backkamera | H/K |. Utrustningsnivå: Plus. Miltal: 1 965 mil. Årsmodell: 2026. Växellåda: Automat. Bränsle: El. Registreringsnummer: RCP91L. Kontakta oss för mer information om detta fordon.</g:description>
+    <description>M Ext Plus | Backkamera | H/K |. Utrustningsnivå: Plus. Miltal: 1 965 mil. Årsmodell: 2026. Växellåda: Automat. Bränsle: El. Registreringsnummer: RCP91L. Kontakta oss för mer information om detta fordon.</description>
+    <g:link>https://www.rejmesbil.se/sok/id/50e932be-2dfd-5b57-9c3f-9c9def2f9af3</g:link>
+    <link>https://www.rejmesbil.se/sok/id/50e932be-2dfd-5b57-9c3f-9c9def2f9af3</link>
+    <url>https://www.rejmesbil.se/sok/id/50e932be-2dfd-5b57-9c3f-9c9def2f9af3</url>
+    <g:brand>Volvo</g:brand>
+    <brand>Volvo</brand>
+    <make>Volvo</make>
+    <g:image_link>https://cdn.wayke.se/cfit/d451d15e-f315-4512-b3d0-a74e29ed8c96/c6867053-1f0c-4beb-bbe4-c5102c15432e?format=jpeg&amp;r=0000000&amp;w=770&amp;h=514</g:image_link>
+    <image>
+      <url>https://cdn.wayke.se/cfit/d451d15e-f315-4512-b3d0-a74e29ed8c96/c6867053-1f0c-4beb-bbe4-c5102c15432e?format=jpeg&amp;r=0000000&amp;w=770&amp;h=514</url>
+      <tag>Exterior</tag>
+    </image>
+    <model>EX30</model>
+    <year>2026</year>
+    <mileage>
+      <value>19650</value>
+      <unit>KM</unit>
+    </mileage>
+    <body_style>Sedan</body_style>
+    <fuel_type>Electric</fuel_type>
+    <transmission>Automatic</transmission>
+    <g:price>409500 SEK</g:price>
+    <price>409500 SEK</price>
+    <address format="simple">
+      <component name="addr1">Rejmes Halland - Halmstad</component>
+      <component name="city">Halmstad</component>
+      <component name="region">Halmstad</component>
+      <component name="country">SE</component>
+    </address>
+    <sale_price>409500 SEK</sale_price>
+    <g:availability>in stock</g:availability>
+    <availability>in stock</availability>
+    <g:condition>new</g:condition>
+    <condition>new</condition>
+    <state_of_vehicle>NEW</state_of_vehicle>
+    <dealer_id>81e8dd8a-5822-455c-aa41-e4a9420a2a5b</dealer_id>
+    </item>
+    <item>
+    <g:id>f142f81d-9d84-5f77-87fb-26ae2c0f919b</g:id>
+    <g:google_product_category>916</g:google_product_category>
+    <g:fb_product_category>173</g:fb_product_category>
+    <vehicle_id>f142f81d-9d84-5f77-87fb-26ae2c0f919b</vehicle_id>
+    <vehicle_registration_plate>WBN14T</vehicle_registration_plate>
+    <g:title>Volvo EX40 M Ext Ultra | 360° | Drag | H/K |</g:title>
+    <title>Volvo EX40 M Ext Ultra | 360° | Drag | H/K |</title>
+    <g:description>M Ext Ultra | 360° | Drag | H/K |. Utrustningsnivå: Ultra. Miltal: 6 487 mil. Årsmodell: 2025. Växellåda: Automat. Bränsle: El. Registreringsnummer: WBN14T. Kontakta oss för mer information om detta fordon.</g:description>
+    <description>M Ext Ultra | 360° | Drag | H/K |. Utrustningsnivå: Ultra. Miltal: 6 487 mil. Årsmodell: 2025. Växellåda: Automat. Bränsle: El. Registreringsnummer: WBN14T. Kontakta oss för mer information om detta fordon.</description>
+    <g:link>https://www.rejmesbil.se/sok/id/f142f81d-9d84-5f77-87fb-26ae2c0f919b</g:link>
+    <link>https://www.rejmesbil.se/sok/id/f142f81d-9d84-5f77-87fb-26ae2c0f919b</link>
+    <url>https://www.rejmesbil.se/sok/id/f142f81d-9d84-5f77-87fb-26ae2c0f919b</url>
+    <g:brand>Volvo</g:brand>
+    <brand>Volvo</brand>
+    <make>Volvo</make>
+    <g:image_link>https://cdn.wayke.se/cfit/v3/452b9a4b-aa00-45da-ae7f-9e3713bd58bb?format=jpeg&amp;w=770&amp;h=514</g:image_link>
+    <image>
+      <url>https://cdn.wayke.se/cfit/v3/452b9a4b-aa00-45da-ae7f-9e3713bd58bb?format=jpeg&amp;w=770&amp;h=514</url>
+      <tag>Exterior</tag>
+    </image>
+    <model>EX40</model>
+    <year>2025</year>
+    <mileage>
+      <value>64870</value>
+      <unit>KM</unit>
+    </mileage>
+    <body_style>Sedan</body_style>
+    <fuel_type>Electric</fuel_type>
+    <transmission>Automatic</transmission>
+    <g:price>464500 SEK</g:price>
+    <price>464500 SEK</price>
+    <address format="simple">
+      <component name="addr1">Rejmes Halland - Halmstad</component>
+      <component name="city">Halmstad</component>
+      <component name="region">Halmstad</component>
+      <component name="country">SE</component>
+    </address>
+    <sale_price>464500 SEK</sale_price>
+    <g:availability>in stock</g:availability>
+    <availability>in stock</availability>
+    <g:condition>used</g:condition>
+    <condition>used</condition>
+    <state_of_vehicle>USED</state_of_vehicle>
+    <dealer_id>81e8dd8a-5822-455c-aa41-e4a9420a2a5b</dealer_id>
+    </item>
+    <item>
+    <g:id>4b3a7776-782e-5ace-b51e-fb142615977e</g:id>
+    <g:google_product_category>916</g:google_product_category>
+    <g:fb_product_category>173</g:fb_product_category>
+    <vehicle_id>4b3a7776-782e-5ace-b51e-fb142615977e</vehicle_id>
+    <vehicle_registration_plate>YSC59D</vehicle_registration_plate>
+    <g:title>Volvo EC40 M Ext Core SE | Dragkrok | 360-kamera</g:title>
+    <title>Volvo EC40 M Ext Core SE | Dragkrok | 360-kamera</title>
+    <g:description>M Ext Core SE | Dragkrok | 360-kamera. Utrustningsnivå: Core Special Edition. Miltal: 3 517 mil. Årsmodell: 2025. Växellåda: Automat. Bränsle: El. Registreringsnummer: YSC59D. Kontakta oss för mer information om detta fordon.</g:description>
+    <description>M Ext Core SE | Dragkrok | 360-kamera. Utrustningsnivå: Core Special Edition. Miltal: 3 517 mil. Årsmodell: 2025. Växellåda: Automat. Bränsle: El. Registreringsnummer: YSC59D. Kontakta oss för mer information om detta fordon.</description>
+    <g:link>https://www.rejmesbil.se/sok/id/4b3a7776-782e-5ace-b51e-fb142615977e</g:link>
+    <link>https://www.rejmesbil.se/sok/id/4b3a7776-782e-5ace-b51e-fb142615977e</link>
+    <url>https://www.rejmesbil.se/sok/id/4b3a7776-782e-5ace-b51e-fb142615977e</url>
+    <g:brand>Volvo</g:brand>
+    <brand>Volvo</brand>
+    <make>Volvo</make>
+    <g:image_link>https://cdn.wayke.se/cfit/v3/91dbae68-568f-49f7-bc97-b5b846c8a223?format=jpeg&amp;w=770&amp;h=514</g:image_link>
+    <image>
+      <url>https://cdn.wayke.se/cfit/v3/91dbae68-568f-49f7-bc97-b5b846c8a223?format=jpeg&amp;w=770&amp;h=514</url>
+      <tag>Exterior</tag>
+    </image>
+    <model>EC40</model>
+    <year>2025</year>
+    <mileage>
+      <value>35170</value>
+      <unit>KM</unit>
+    </mileage>
+    <body_style>Sedan</body_style>
+    <fuel_type>Electric</fuel_type>
+    <transmission>Automatic</transmission>
+    <g:price>439500 SEK</g:price>
+    <price>439500 SEK</price>
+    <address format="simple">
+      <component name="addr1">Rejmes Halland - Halmstad</component>
+      <component name="city">Halmstad</component>
+      <component name="region">Halmstad</component>
+      <component name="country">SE</component>
+    </address>
+    <sale_price>439500 SEK</sale_price>
+    <g:availability>in stock</g:availability>
+    <availability>in stock</availability>
+    <g:condition>used</g:condition>
+    <condition>used</condition>
+    <state_of_vehicle>USED</state_of_vehicle>
+    <dealer_id>81e8dd8a-5822-455c-aa41-e4a9420a2a5b</dealer_id>
+    </item>
+    <item>
+    <g:id>6b61dd1a-e2f1-5e26-8dd1-0773e511b106</g:id>
+    <g:google_product_category>916</g:google_product_category>
+    <g:fb_product_category>173</g:fb_product_category>
+    <vehicle_id>6b61dd1a-e2f1-5e26-8dd1-0773e511b106</vehicle_id>
+    <vehicle_registration_plate>ZZA43F</vehicle_registration_plate>
+    <g:title>Volvo EC40 M Ext CoreSE | Dragkrok | 360-kamera</g:title>
+    <title>Volvo EC40 M Ext CoreSE | Dragkrok | 360-kamera</title>
+    <g:description>M Ext CoreSE | Dragkrok | 360-kamera. Utrustningsnivå: Core Special Edition. Miltal: 5 497 mil. Årsmodell: 2025. Växellåda: Automat. Bränsle: El. Registreringsnummer: ZZA43F. Kontakta oss för mer information om detta fordon.</g:description>
+    <description>M Ext CoreSE | Dragkrok | 360-kamera. Utrustningsnivå: Core Special Edition. Miltal: 5 497 mil. Årsmodell: 2025. Växellåda: Automat. Bränsle: El. Registreringsnummer: ZZA43F. Kontakta oss för mer information om detta fordon.</description>
+    <g:link>https://www.rejmesbil.se/sok/id/6b61dd1a-e2f1-5e26-8dd1-0773e511b106</g:link>
+    <link>https://www.rejmesbil.se/sok/id/6b61dd1a-e2f1-5e26-8dd1-0773e511b106</link>
+    <url>https://www.rejmesbil.se/sok/id/6b61dd1a-e2f1-5e26-8dd1-0773e511b106</url>
+    <g:brand>Volvo</g:brand>
+    <brand>Volvo</brand>
+    <make>Volvo</make>
+    <g:image_link>https://cdn.wayke.se/cfit/v3/6e411816-cfef-4c84-8fc7-5b50fc29bad9?format=jpeg&amp;w=770&amp;h=514</g:image_link>
+    <image>
+      <url>https://cdn.wayke.se/cfit/v3/6e411816-cfef-4c84-8fc7-5b50fc29bad9?format=jpeg&amp;w=770&amp;h=514</url>
+      <tag>Exterior</tag>
+    </image>
+    <model>EC40</model>
+    <year>2025</year>
+    <mileage>
+      <value>54970</value>
+      <unit>KM</unit>
+    </mileage>
+    <body_style>Sedan</body_style>
+    <fuel_type>Electric</fuel_type>
+    <transmission>Automatic</transmission>
+    <g:price>429500 SEK</g:price>
+    <price>429500 SEK</price>
+    <address format="simple">
+      <component name="addr1">Rejmes Halland - Falkenberg</component>
+      <component name="city">Falkenberg</component>
+      <component name="region">Falkenberg</component>
+      <component name="country">SE</component>
+    </address>
+    <sale_price>429500 SEK</sale_price>
+    <g:availability>in stock</g:availability>
+    <availability>in stock</availability>
+    <g:condition>used</g:condition>
+    <condition>used</condition>
+    <state_of_vehicle>USED</state_of_vehicle>
+    <dealer_id>a19b2c7e-0d5f-4834-bf2d-a285eff2d725</dealer_id>
+    </item>
+    <item>
+    <g:id>db9c4c39-79fa-5250-b384-3c086160a2ea</g:id>
+    <g:google_product_category>916</g:google_product_category>
+    <g:fb_product_category>173</g:fb_product_category>
+    <vehicle_id>db9c4c39-79fa-5250-b384-3c086160a2ea</vehicle_id>
+    <vehicle_registration_plate>TJT51S</vehicle_registration_plate>
+    <g:title>Volvo V90 T6 Plus Dark Nordic Edt | 360° | Drag | H/K | Läder | Teknikpaket |</g:title>
+    <title>Volvo V90 T6 Plus Dark Nordic Edt | 360° | Drag | H/K | Läder | Teknikpaket |</title>
+    <g:description>T6 Plus Dark Nordic Edt | 360° | Drag | H/K | Läder | Teknikpaket |. Utrustningsnivå: Plus Nordic Edition. Miltal: 2 520 mil. Årsmodell: 2026. Växellåda: Automat. Bränsle: Bensin+El. Registreringsnummer: TJT51S. Kontakta oss för mer information om detta fordon.</g:description>
+    <description>T6 Plus Dark Nordic Edt | 360° | Drag | H/K | Läder | Teknikpaket |. Utrustningsnivå: Plus Nordic Edition. Miltal: 2 520 mil. Årsmodell: 2026. Växellåda: Automat. Bränsle: Bensin+El. Registreringsnummer: TJT51S. Kontakta oss för mer information om detta fordon.</description>
+    <g:link>https://www.rejmesbil.se/sok/id/db9c4c39-79fa-5250-b384-3c086160a2ea</g:link>
+    <link>https://www.rejmesbil.se/sok/id/db9c4c39-79fa-5250-b384-3c086160a2ea</link>
+    <url>https://www.rejmesbil.se/sok/id/db9c4c39-79fa-5250-b384-3c086160a2ea</url>
+    <g:brand>Volvo</g:brand>
+    <brand>Volvo</brand>
+    <make>Volvo</make>
+    <g:image_link>https://cdn.wayke.se/cfit/6c9eb1e4-3b14-4c7f-8e08-69dd47eb6764/b564b8b5-258c-46e4-9f8e-718ec68778e7?format=jpeg&amp;r=0000000&amp;w=770&amp;h=514</g:image_link>
+    <image>
+      <url>https://cdn.wayke.se/cfit/6c9eb1e4-3b14-4c7f-8e08-69dd47eb6764/b564b8b5-258c-46e4-9f8e-718ec68778e7?format=jpeg&amp;r=0000000&amp;w=770&amp;h=514</url>
+      <tag>Exterior</tag>
+    </image>
+    <model>V90</model>
+    <year>2026</year>
+    <mileage>
+      <value>25200</value>
+      <unit>KM</unit>
+    </mileage>
+    <body_style>Wagon</body_style>
+    <fuel_type>Bensin+El</fuel_type>
+    <transmission>Automatic</transmission>
+    <g:price>489500 SEK</g:price>
+    <price>489500 SEK</price>
+    <address format="simple">
+      <component name="addr1">Rejmes Halland - Halmstad</component>
+      <component name="city">Halmstad</component>
+      <component name="region">Halmstad</component>
+      <component name="country">SE</component>
+    </address>
+    <sale_price>489500 SEK</sale_price>
+    <g:availability>in stock</g:availability>
+    <availability>in stock</availability>
+    <g:condition>new</g:condition>
+    <condition>new</condition>
+    <state_of_vehicle>NEW</state_of_vehicle>
+    <dealer_id>81e8dd8a-5822-455c-aa41-e4a9420a2a5b</dealer_id>
+    </item>
+    <item>
     <g:id>389381f9-d0fb-562b-92ec-61a8ee7faebc</g:id>
     <g:google_product_category>916</g:google_product_category>
     <g:fb_product_category>173</g:fb_product_category>
@@ -20,6 +291,11 @@
     <g:brand>Volvo</g:brand>
     <brand>Volvo</brand>
     <make>Volvo</make>
+    <g:image_link>https://cdn.wayke.se/cfit/v3/456e91cf916d4700862559d8d1d57526/8f02a29867d149b2b1c5f96f70d30b1f?format=jpeg&amp;w=770&amp;h=514</g:image_link>
+    <image>
+      <url>https://cdn.wayke.se/cfit/v3/456e91cf916d4700862559d8d1d57526/8f02a29867d149b2b1c5f96f70d30b1f?format=jpeg&amp;w=770&amp;h=514</url>
+      <tag>Exterior</tag>
+    </image>
     <model>EX40</model>
     <year>2025</year>
     <mileage>
@@ -1058,52 +1334,6 @@
     <dealer_id>81e8dd8a-5822-455c-aa41-e4a9420a2a5b</dealer_id>
     </item>
     <item>
-    <g:id>0e66fd23-b547-5d9a-8ffe-f609f4f0f150</g:id>
-    <g:google_product_category>916</g:google_product_category>
-    <g:fb_product_category>173</g:fb_product_category>
-    <vehicle_id>0e66fd23-b547-5d9a-8ffe-f609f4f0f150</vehicle_id>
-    <vehicle_registration_plate>WRX47Z</vehicle_registration_plate>
-    <g:title>Volvo V60 T6 Plus Dark Nordic Edt | 360° | Läder | H/K | Teknikpaket |</g:title>
-    <title>Volvo V60 T6 Plus Dark Nordic Edt | 360° | Läder | H/K | Teknikpaket |</title>
-    <g:description>T6 Plus Dark Nordic Edt | 360° | Läder | H/K | Teknikpaket |. Utrustningsnivå: Plus Nordic Edition. Miltal: 1 972 mil. Årsmodell: 2026. Växellåda: Automat. Bränsle: Bensin+El. Registreringsnummer: WRX47Z. Kontakta oss för mer information om detta fordon.</g:description>
-    <description>T6 Plus Dark Nordic Edt | 360° | Läder | H/K | Teknikpaket |. Utrustningsnivå: Plus Nordic Edition. Miltal: 1 972 mil. Årsmodell: 2026. Växellåda: Automat. Bränsle: Bensin+El. Registreringsnummer: WRX47Z. Kontakta oss för mer information om detta fordon.</description>
-    <g:link>https://www.rejmesbil.se/sok/id/0e66fd23-b547-5d9a-8ffe-f609f4f0f150</g:link>
-    <link>https://www.rejmesbil.se/sok/id/0e66fd23-b547-5d9a-8ffe-f609f4f0f150</link>
-    <url>https://www.rejmesbil.se/sok/id/0e66fd23-b547-5d9a-8ffe-f609f4f0f150</url>
-    <g:brand>Volvo</g:brand>
-    <brand>Volvo</brand>
-    <make>Volvo</make>
-    <g:image_link>https://cdn.wayke.se/cfit/v3/3c293c0784c94d5499139ae1515abe6a/53490d8b26c74e42ae8c4b4bd0490cce?format=jpeg&amp;w=770&amp;h=514</g:image_link>
-    <image>
-      <url>https://cdn.wayke.se/cfit/v3/3c293c0784c94d5499139ae1515abe6a/53490d8b26c74e42ae8c4b4bd0490cce?format=jpeg&amp;w=770&amp;h=514</url>
-      <tag>Exterior</tag>
-    </image>
-    <model>V60</model>
-    <year>2026</year>
-    <mileage>
-      <value>19720</value>
-      <unit>KM</unit>
-    </mileage>
-    <body_style>Wagon</body_style>
-    <fuel_type>Bensin+El</fuel_type>
-    <transmission>Automatic</transmission>
-    <g:price>479500 SEK</g:price>
-    <price>479500 SEK</price>
-    <address format="simple">
-      <component name="addr1">Rejmes Halland - Halmstad</component>
-      <component name="city">Halmstad</component>
-      <component name="region">Halmstad</component>
-      <component name="country">SE</component>
-    </address>
-    <sale_price>479500 SEK</sale_price>
-    <g:availability>in stock</g:availability>
-    <availability>in stock</availability>
-    <g:condition>new</g:condition>
-    <condition>new</condition>
-    <state_of_vehicle>NEW</state_of_vehicle>
-    <dealer_id>81e8dd8a-5822-455c-aa41-e4a9420a2a5b</dealer_id>
-    </item>
-    <item>
     <g:id>9cda14c6-2619-4299-b92d-714ed013677a</g:id>
     <g:google_product_category>916</g:google_product_category>
     <g:fb_product_category>173</g:fb_product_category>
@@ -1518,52 +1748,6 @@
     <dealer_id>81e8dd8a-5822-455c-aa41-e4a9420a2a5b</dealer_id>
     </item>
     <item>
-    <g:id>609e0333-3003-50bc-a2ff-e48e4cb9479f</g:id>
-    <g:google_product_category>916</g:google_product_category>
-    <g:fb_product_category>173</g:fb_product_category>
-    <vehicle_id>609e0333-3003-50bc-a2ff-e48e4cb9479f</vehicle_id>
-    <vehicle_registration_plate>XON96D</vehicle_registration_plate>
-    <g:title>Volvo EC40 M Ext CoreSE | 360° |</g:title>
-    <title>Volvo EC40 M Ext CoreSE | 360° |</title>
-    <g:description>M Ext CoreSE | 360° |. Utrustningsnivå: Core Special Edition. Miltal: 2 425 mil. Årsmodell: 2025. Växellåda: Automat. Bränsle: El. Registreringsnummer: XON96D. Kontakta oss för mer information om detta fordon.</g:description>
-    <description>M Ext CoreSE | 360° |. Utrustningsnivå: Core Special Edition. Miltal: 2 425 mil. Årsmodell: 2025. Växellåda: Automat. Bränsle: El. Registreringsnummer: XON96D. Kontakta oss för mer information om detta fordon.</description>
-    <g:link>https://www.rejmesbil.se/sok/id/609e0333-3003-50bc-a2ff-e48e4cb9479f</g:link>
-    <link>https://www.rejmesbil.se/sok/id/609e0333-3003-50bc-a2ff-e48e4cb9479f</link>
-    <url>https://www.rejmesbil.se/sok/id/609e0333-3003-50bc-a2ff-e48e4cb9479f</url>
-    <g:brand>Volvo</g:brand>
-    <brand>Volvo</brand>
-    <make>Volvo</make>
-    <g:image_link>https://cdn.wayke.se/cfit/v3/ea738ba6daec4b1d94b3d8cdeb1dc885/e057cc71a5dc41fca24fe8993edbce62?format=jpeg&amp;w=770&amp;h=514</g:image_link>
-    <image>
-      <url>https://cdn.wayke.se/cfit/v3/ea738ba6daec4b1d94b3d8cdeb1dc885/e057cc71a5dc41fca24fe8993edbce62?format=jpeg&amp;w=770&amp;h=514</url>
-      <tag>Exterior</tag>
-    </image>
-    <model>EC40</model>
-    <year>2025</year>
-    <mileage>
-      <value>24250</value>
-      <unit>KM</unit>
-    </mileage>
-    <body_style>Sedan</body_style>
-    <fuel_type>Electric</fuel_type>
-    <transmission>Automatic</transmission>
-    <g:price>439500 SEK</g:price>
-    <price>439500 SEK</price>
-    <address format="simple">
-      <component name="addr1">Rejmes Halland - Laholm</component>
-      <component name="city">Laholm</component>
-      <component name="region">Laholm</component>
-      <component name="country">SE</component>
-    </address>
-    <sale_price>439500 SEK</sale_price>
-    <g:availability>in stock</g:availability>
-    <availability>in stock</availability>
-    <g:condition>used</g:condition>
-    <condition>used</condition>
-    <state_of_vehicle>USED</state_of_vehicle>
-    <dealer_id>cddd81a6-5031-42cd-a468-67eb1f2299c7</dealer_id>
-    </item>
-    <item>
     <g:id>c14beee0-41e2-5353-917b-401575376e51</g:id>
     <g:google_product_category>916</g:google_product_category>
     <g:fb_product_category>173</g:fb_product_category>
@@ -1694,52 +1878,6 @@
       <component name="country">SE</component>
     </address>
     <sale_price>509500 SEK</sale_price>
-    <g:availability>in stock</g:availability>
-    <availability>in stock</availability>
-    <g:condition>used</g:condition>
-    <condition>used</condition>
-    <state_of_vehicle>USED</state_of_vehicle>
-    <dealer_id>81e8dd8a-5822-455c-aa41-e4a9420a2a5b</dealer_id>
-    </item>
-    <item>
-    <g:id>f14a08c0-678e-5076-855c-8ae610c45b88</g:id>
-    <g:google_product_category>916</g:google_product_category>
-    <g:fb_product_category>173</g:fb_product_category>
-    <vehicle_id>f14a08c0-678e-5076-855c-8ae610c45b88</vehicle_id>
-    <vehicle_registration_plate>OAZ60R</vehicle_registration_plate>
-    <g:title>Volvo XC40 Recharge T4 Plus Bright | Backkamera | Drag |</g:title>
-    <title>Volvo XC40 Recharge T4 Plus Bright | Backkamera | Drag |</title>
-    <g:description>Recharge T4 Plus Bright | Backkamera | Drag |. Utrustningsnivå: Plus. Miltal: 4 700 mil. Årsmodell: 2023. Växellåda: Automat. Bränsle: Bensin+El. Registreringsnummer: OAZ60R. Kontakta oss för mer information om detta fordon.</g:description>
-    <description>Recharge T4 Plus Bright | Backkamera | Drag |. Utrustningsnivå: Plus. Miltal: 4 700 mil. Årsmodell: 2023. Växellåda: Automat. Bränsle: Bensin+El. Registreringsnummer: OAZ60R. Kontakta oss för mer information om detta fordon.</description>
-    <g:link>https://www.rejmesbil.se/sok/id/f14a08c0-678e-5076-855c-8ae610c45b88</g:link>
-    <link>https://www.rejmesbil.se/sok/id/f14a08c0-678e-5076-855c-8ae610c45b88</link>
-    <url>https://www.rejmesbil.se/sok/id/f14a08c0-678e-5076-855c-8ae610c45b88</url>
-    <g:brand>Volvo</g:brand>
-    <brand>Volvo</brand>
-    <make>Volvo</make>
-    <g:image_link>https://cdn.wayke.se/cfit/v3/e8a95cf942a148debb7ac9255a123c5a/0004b615aa9646569de3839fb5627dbe?format=jpeg&amp;w=770&amp;h=514</g:image_link>
-    <image>
-      <url>https://cdn.wayke.se/cfit/v3/e8a95cf942a148debb7ac9255a123c5a/0004b615aa9646569de3839fb5627dbe?format=jpeg&amp;w=770&amp;h=514</url>
-      <tag>Exterior</tag>
-    </image>
-    <model>XC40</model>
-    <year>2023</year>
-    <mileage>
-      <value>47000</value>
-      <unit>KM</unit>
-    </mileage>
-    <body_style>SUV</body_style>
-    <fuel_type>Bensin+El</fuel_type>
-    <transmission>Automatic</transmission>
-    <g:price>379500 SEK</g:price>
-    <price>379500 SEK</price>
-    <address format="simple">
-      <component name="addr1">Rejmes Halland - Halmstad</component>
-      <component name="city">Halmstad</component>
-      <component name="region">Halmstad</component>
-      <component name="country">SE</component>
-    </address>
-    <sale_price>379500 SEK</sale_price>
     <g:availability>in stock</g:availability>
     <availability>in stock</availability>
     <g:condition>used</g:condition>
@@ -2535,10 +2673,10 @@
     <g:fb_product_category>173</g:fb_product_category>
     <vehicle_id>9443a6ba-942b-5115-9c20-c134a5fe29d6</vehicle_id>
     <vehicle_registration_plate>KCM09L</vehicle_registration_plate>
-    <g:title>Volvo XC60 Recharge T6II Ulti Dark| B&amp;W | Luftfjädring | 360° |</g:title>
-    <title>Volvo XC60 Recharge T6II Ulti Dark| B&amp;W | Luftfjädring | 360° |</title>
-    <g:description>Recharge T6II Ulti Dark| B&amp;W | Luftfjädring | 360° |. Utrustningsnivå: Ultimate. Miltal: 7 071 mil. Årsmodell: 2024. Växellåda: Automat. Bränsle: Bensin+El. Registreringsnummer: KCM09L. Kontakta oss för mer information om detta fordon.</g:description>
-    <description>Recharge T6II Ulti Dark| B&amp;W | Luftfjädring | 360° |. Utrustningsnivå: Ultimate. Miltal: 7 071 mil. Årsmodell: 2024. Växellåda: Automat. Bränsle: Bensin+El. Registreringsnummer: KCM09L. Kontakta oss för mer information om detta fordon.</description>
+    <g:title>Volvo XC60 Recharge T6II Ulti Dark| B&amp;W | Luftfjäd | 360° |Nya däc</g:title>
+    <title>Volvo XC60 Recharge T6II Ulti Dark| B&amp;W | Luftfjäd | 360° |Nya däc</title>
+    <g:description>Recharge T6II Ulti Dark| B&amp;W | Luftfjäd | 360° |Nya däc. Utrustningsnivå: Ultimate. Miltal: 7 071 mil. Årsmodell: 2024. Växellåda: Automat. Bränsle: Bensin+El. Registreringsnummer: KCM09L. Kontakta oss för mer information om detta fordon.</g:description>
+    <description>Recharge T6II Ulti Dark| B&amp;W | Luftfjäd | 360° |Nya däc. Utrustningsnivå: Ultimate. Miltal: 7 071 mil. Årsmodell: 2024. Växellåda: Automat. Bränsle: Bensin+El. Registreringsnummer: KCM09L. Kontakta oss för mer information om detta fordon.</description>
     <g:link>https://www.rejmesbil.se/sok/id/9443a6ba-942b-5115-9c20-c134a5fe29d6</g:link>
     <link>https://www.rejmesbil.se/sok/id/9443a6ba-942b-5115-9c20-c134a5fe29d6</link>
     <url>https://www.rejmesbil.se/sok/id/9443a6ba-942b-5115-9c20-c134a5fe29d6</url>
@@ -2758,52 +2896,6 @@
     <condition>used</condition>
     <state_of_vehicle>USED</state_of_vehicle>
     <dealer_id>cddd81a6-5031-42cd-a468-67eb1f2299c7</dealer_id>
-    </item>
-    <item>
-    <g:id>dade54dd-6de3-5640-b49b-d1af3eb2b185</g:id>
-    <g:google_product_category>916</g:google_product_category>
-    <g:fb_product_category>173</g:fb_product_category>
-    <vehicle_id>dade54dd-6de3-5640-b49b-d1af3eb2b185</vehicle_id>
-    <vehicle_registration_plate>YSC59D</vehicle_registration_plate>
-    <g:title>Volvo EC40 M Ext Core SE | Dragkrok | 360-kamera</g:title>
-    <title>Volvo EC40 M Ext Core SE | Dragkrok | 360-kamera</title>
-    <g:description>M Ext Core SE | Dragkrok | 360-kamera. Utrustningsnivå: Core Special Edition. Miltal: 3 517 mil. Årsmodell: 2025. Växellåda: Automat. Bränsle: El. Registreringsnummer: YSC59D. Kontakta oss för mer information om detta fordon.</g:description>
-    <description>M Ext Core SE | Dragkrok | 360-kamera. Utrustningsnivå: Core Special Edition. Miltal: 3 517 mil. Årsmodell: 2025. Växellåda: Automat. Bränsle: El. Registreringsnummer: YSC59D. Kontakta oss för mer information om detta fordon.</description>
-    <g:link>https://www.rejmesbil.se/sok/id/dade54dd-6de3-5640-b49b-d1af3eb2b185</g:link>
-    <link>https://www.rejmesbil.se/sok/id/dade54dd-6de3-5640-b49b-d1af3eb2b185</link>
-    <url>https://www.rejmesbil.se/sok/id/dade54dd-6de3-5640-b49b-d1af3eb2b185</url>
-    <g:brand>Volvo</g:brand>
-    <brand>Volvo</brand>
-    <make>Volvo</make>
-    <g:image_link>https://cdn.wayke.se/cfit/v3/788cea080bf84c1394218e18184f2192/5f9520d5f9ed40788eda90dd23130d0f?format=jpeg&amp;w=770&amp;h=514</g:image_link>
-    <image>
-      <url>https://cdn.wayke.se/cfit/v3/788cea080bf84c1394218e18184f2192/5f9520d5f9ed40788eda90dd23130d0f?format=jpeg&amp;w=770&amp;h=514</url>
-      <tag>Exterior</tag>
-    </image>
-    <model>EC40</model>
-    <year>2025</year>
-    <mileage>
-      <value>35170</value>
-      <unit>KM</unit>
-    </mileage>
-    <body_style>Sedan</body_style>
-    <fuel_type>Electric</fuel_type>
-    <transmission>Automatic</transmission>
-    <g:price>439500 SEK</g:price>
-    <price>439500 SEK</price>
-    <address format="simple">
-      <component name="addr1">Rejmes Halland - Falkenberg</component>
-      <component name="city">Falkenberg</component>
-      <component name="region">Falkenberg</component>
-      <component name="country">SE</component>
-    </address>
-    <sale_price>439500 SEK</sale_price>
-    <g:availability>in stock</g:availability>
-    <availability>in stock</availability>
-    <g:condition>used</g:condition>
-    <condition>used</condition>
-    <state_of_vehicle>USED</state_of_vehicle>
-    <dealer_id>a19b2c7e-0d5f-4834-bf2d-a285eff2d725</dealer_id>
     </item>
     <item>
     <g:id>8880ab1d-1ede-5d41-8348-12000392efd1</g:id>
@@ -3396,52 +3488,6 @@
       <component name="country">SE</component>
     </address>
     <sale_price>269500 SEK</sale_price>
-    <g:availability>in stock</g:availability>
-    <availability>in stock</availability>
-    <g:condition>used</g:condition>
-    <condition>used</condition>
-    <state_of_vehicle>USED</state_of_vehicle>
-    <dealer_id>81e8dd8a-5822-455c-aa41-e4a9420a2a5b</dealer_id>
-    </item>
-    <item>
-    <g:id>70cf7468-f91a-586a-b624-886fcfa815fb</g:id>
-    <g:google_product_category>916</g:google_product_category>
-    <g:fb_product_category>173</g:fb_product_category>
-    <vehicle_id>70cf7468-f91a-586a-b624-886fcfa815fb</vehicle_id>
-    <vehicle_registration_plate>ZZA43F</vehicle_registration_plate>
-    <g:title>Volvo EC40 M Ext CoreSE | Dragkrok | 360-kamera</g:title>
-    <title>Volvo EC40 M Ext CoreSE | Dragkrok | 360-kamera</title>
-    <g:description>M Ext CoreSE | Dragkrok | 360-kamera. Utrustningsnivå: Core Special Edition. Miltal: 5 497 mil. Årsmodell: 2025. Växellåda: Automat. Bränsle: El. Registreringsnummer: ZZA43F. Kontakta oss för mer information om detta fordon.</g:description>
-    <description>M Ext CoreSE | Dragkrok | 360-kamera. Utrustningsnivå: Core Special Edition. Miltal: 5 497 mil. Årsmodell: 2025. Växellåda: Automat. Bränsle: El. Registreringsnummer: ZZA43F. Kontakta oss för mer information om detta fordon.</description>
-    <g:link>https://www.rejmesbil.se/sok/id/70cf7468-f91a-586a-b624-886fcfa815fb</g:link>
-    <link>https://www.rejmesbil.se/sok/id/70cf7468-f91a-586a-b624-886fcfa815fb</link>
-    <url>https://www.rejmesbil.se/sok/id/70cf7468-f91a-586a-b624-886fcfa815fb</url>
-    <g:brand>Volvo</g:brand>
-    <brand>Volvo</brand>
-    <make>Volvo</make>
-    <g:image_link>https://cdn.wayke.se/cfit/v3/045792a7ac82492f952cb0954d102850/da09cd2623ab40239541aabd6e6d0317?format=jpeg&amp;w=770&amp;h=514</g:image_link>
-    <image>
-      <url>https://cdn.wayke.se/cfit/v3/045792a7ac82492f952cb0954d102850/da09cd2623ab40239541aabd6e6d0317?format=jpeg&amp;w=770&amp;h=514</url>
-      <tag>Exterior</tag>
-    </image>
-    <model>EC40</model>
-    <year>2025</year>
-    <mileage>
-      <value>54970</value>
-      <unit>KM</unit>
-    </mileage>
-    <body_style>Sedan</body_style>
-    <fuel_type>Electric</fuel_type>
-    <transmission>Automatic</transmission>
-    <g:price>429500 SEK</g:price>
-    <price>429500 SEK</price>
-    <address format="simple">
-      <component name="addr1">Rejmes Halland - Halmstad</component>
-      <component name="city">Halmstad</component>
-      <component name="region">Halmstad</component>
-      <component name="country">SE</component>
-    </address>
-    <sale_price>429500 SEK</sale_price>
     <g:availability>in stock</g:availability>
     <availability>in stock</availability>
     <g:condition>used</g:condition>
@@ -4721,15 +4767,15 @@
     <body_style>SUV</body_style>
     <fuel_type>Bensin+El</fuel_type>
     <transmission>Automatic</transmission>
-    <g:price>589500 SEK</g:price>
-    <price>589500 SEK</price>
+    <g:price>579500 SEK</g:price>
+    <price>579500 SEK</price>
     <address format="simple">
       <component name="addr1">Rejmes Halland - Halmstad</component>
       <component name="city">Halmstad</component>
       <component name="region">Halmstad</component>
       <component name="country">SE</component>
     </address>
-    <sale_price>589500 SEK</sale_price>
+    <sale_price>579500 SEK</sale_price>
     <g:availability>in stock</g:availability>
     <availability>in stock</availability>
     <g:condition>new</g:condition>
@@ -5433,19 +5479,19 @@
     <g:fb_product_category>173</g:fb_product_category>
     <vehicle_id>7fa9d9ee-faca-4d8a-b32c-30beca797996</vehicle_id>
     <vehicle_registration_plate>ZOK62L</vehicle_registration_plate>
-    <g:title>Volvo V60 B4 AWD Diesel Adv SE | Dragkrok | Navigation | Backkamera</g:title>
-    <title>Volvo V60 B4 AWD Diesel Adv SE | Dragkrok | Navigation | Backkamera</title>
-    <g:description>B4 AWD Diesel Adv SE | Dragkrok | Navigation | Backkamera. Utrustningsnivå: Cross Country Advanced. Miltal: 13 038 mil. Årsmodell: 2021. Växellåda: Automat. Bränsle: Diesel. Registreringsnummer: ZOK62L. Kontakta oss för mer information om detta fordon.</g:description>
-    <description>B4 AWD Diesel Adv SE | Dragkrok | Navigation | Backkamera. Utrustningsnivå: Cross Country Advanced. Miltal: 13 038 mil. Årsmodell: 2021. Växellåda: Automat. Bränsle: Diesel. Registreringsnummer: ZOK62L. Kontakta oss för mer information om detta fordon.</description>
+    <g:title>Volvo V60 B4 AWD Diesel Adv SE | Drag | Navi | Kamera | KAMPANJ |</g:title>
+    <title>Volvo V60 B4 AWD Diesel Adv SE | Drag | Navi | Kamera | KAMPANJ |</title>
+    <g:description>B4 AWD Diesel Adv SE | Drag | Navi | Kamera | KAMPANJ |. Utrustningsnivå: Cross Country Advanced. Miltal: 13 038 mil. Årsmodell: 2021. Växellåda: Automat. Bränsle: Diesel. Registreringsnummer: ZOK62L. Kontakta oss för mer information om detta fordon.</g:description>
+    <description>B4 AWD Diesel Adv SE | Drag | Navi | Kamera | KAMPANJ |. Utrustningsnivå: Cross Country Advanced. Miltal: 13 038 mil. Årsmodell: 2021. Växellåda: Automat. Bränsle: Diesel. Registreringsnummer: ZOK62L. Kontakta oss för mer information om detta fordon.</description>
     <g:link>https://www.rejmesbil.se/sok/id/7fa9d9ee-faca-4d8a-b32c-30beca797996</g:link>
     <link>https://www.rejmesbil.se/sok/id/7fa9d9ee-faca-4d8a-b32c-30beca797996</link>
     <url>https://www.rejmesbil.se/sok/id/7fa9d9ee-faca-4d8a-b32c-30beca797996</url>
     <g:brand>Volvo</g:brand>
     <brand>Volvo</brand>
     <make>Volvo</make>
-    <g:image_link>https://cdn.wayke.se/cfit/v3/b257d8c027f54934b72e1dc7983d4d18/f9f672dfdee945f88378d1e7e7ee2e48?format=jpeg&amp;w=770&amp;h=514</g:image_link>
+    <g:image_link>https://cdn.wayke.se/cfit/v3/b257d8c027f54934b72e1dc7983d4d18/f9f672dfdee945f88378d1e7e7ee2e48?format=jpeg&amp;w=770&amp;overlay=39df8a6a-3832-4c4f-89b6-2459562d6a04</g:image_link>
     <image>
-      <url>https://cdn.wayke.se/cfit/v3/b257d8c027f54934b72e1dc7983d4d18/f9f672dfdee945f88378d1e7e7ee2e48?format=jpeg&amp;w=770&amp;h=514</url>
+      <url>https://cdn.wayke.se/cfit/v3/b257d8c027f54934b72e1dc7983d4d18/f9f672dfdee945f88378d1e7e7ee2e48?format=jpeg&amp;w=770&amp;overlay=39df8a6a-3832-4c4f-89b6-2459562d6a04</url>
       <tag>Exterior</tag>
     </image>
     <model>V60</model>
@@ -5702,52 +5748,6 @@
     <condition>used</condition>
     <state_of_vehicle>USED</state_of_vehicle>
     <dealer_id>81e8dd8a-5822-455c-aa41-e4a9420a2a5b</dealer_id>
-    </item>
-    <item>
-    <g:id>cd95f70d-78e8-4a1b-b99f-ec4842a7ba52</g:id>
-    <g:google_product_category>916</g:google_product_category>
-    <g:fb_product_category>173</g:fb_product_category>
-    <vehicle_id>cd95f70d-78e8-4a1b-b99f-ec4842a7ba52</vehicle_id>
-    <vehicle_registration_plate>SGM41S</vehicle_registration_plate>
-    <g:title>Volvo XC90 T8 Ultra Dark | 22&quot; | Executive | B&amp;W | Dragkrok</g:title>
-    <title>Volvo XC90 T8 Ultra Dark | 22&quot; | Executive | B&amp;W | Dragkrok</title>
-    <g:description>T8 Ultra Dark | 22&quot; | Executive | B&amp;W | Dragkrok. Utrustningsnivå: Ultra. Miltal: 3 864 mil. Årsmodell: 2026. Växellåda: Automat. Bränsle: Bensin+El. Registreringsnummer: SGM41S. Kontakta oss för mer information om detta fordon.</g:description>
-    <description>T8 Ultra Dark | 22&quot; | Executive | B&amp;W | Dragkrok. Utrustningsnivå: Ultra. Miltal: 3 864 mil. Årsmodell: 2026. Växellåda: Automat. Bränsle: Bensin+El. Registreringsnummer: SGM41S. Kontakta oss för mer information om detta fordon.</description>
-    <g:link>https://www.rejmesbil.se/sok/id/cd95f70d-78e8-4a1b-b99f-ec4842a7ba52</g:link>
-    <link>https://www.rejmesbil.se/sok/id/cd95f70d-78e8-4a1b-b99f-ec4842a7ba52</link>
-    <url>https://www.rejmesbil.se/sok/id/cd95f70d-78e8-4a1b-b99f-ec4842a7ba52</url>
-    <g:brand>Volvo</g:brand>
-    <brand>Volvo</brand>
-    <make>Volvo</make>
-    <g:image_link>https://cdn.wayke.se/cfit/v3/c9c69d2e-01bd-40bc-b984-0f43a21ecf84?format=jpeg&amp;w=770&amp;overlay=b0ad84bc-64d3-4f66-8100-8754400ecca6</g:image_link>
-    <image>
-      <url>https://cdn.wayke.se/cfit/v3/c9c69d2e-01bd-40bc-b984-0f43a21ecf84?format=jpeg&amp;w=770&amp;overlay=b0ad84bc-64d3-4f66-8100-8754400ecca6</url>
-      <tag>Exterior</tag>
-    </image>
-    <model>XC90</model>
-    <year>2026</year>
-    <mileage>
-      <value>38640</value>
-      <unit>KM</unit>
-    </mileage>
-    <body_style>SUV</body_style>
-    <fuel_type>Bensin+El</fuel_type>
-    <transmission>Automatic</transmission>
-    <g:price>789500 SEK</g:price>
-    <price>789500 SEK</price>
-    <address format="simple">
-      <component name="addr1">Rejmes Halland - Falkenberg</component>
-      <component name="city">Falkenberg</component>
-      <component name="region">Falkenberg</component>
-      <component name="country">SE</component>
-    </address>
-    <sale_price>789500 SEK</sale_price>
-    <g:availability>in stock</g:availability>
-    <availability>in stock</availability>
-    <g:condition>new</g:condition>
-    <condition>new</condition>
-    <state_of_vehicle>NEW</state_of_vehicle>
-    <dealer_id>a19b2c7e-0d5f-4834-bf2d-a285eff2d725</dealer_id>
     </item>
     <item>
     <g:id>fcb78de6-ac67-4a7a-8678-ce8b066f360b</g:id>
